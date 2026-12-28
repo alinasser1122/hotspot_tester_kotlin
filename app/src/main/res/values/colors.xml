@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light background: AppColors.lightBackground -->
+    <color name="app_background">#F7F5F0</color>
+    <!-- Launcher icon background: AppColors.lightPrimary -->
+    <color name="ic_launcher_background">#A91F30</color>
+</resources>
